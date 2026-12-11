@@ -7,6 +7,6 @@ The satellite dish is working based on the code and circuit. For now PWM has not
 
 <p align="center">
   <img width="800" src="readImages/satellite_pass_distribution.png">
-<\p>
+</p>
 
 NOTE: The gear system has been abandoned because we can’t keep the same torque ratio for each axis because the gears will be too large even if we reduce the aspect a bit. Also the system can work without PWM because we can just simply distribute the points closer or further away from each other.
